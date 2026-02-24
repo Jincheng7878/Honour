@@ -1,0 +1,15 @@
+{
+  "name": "manage-it-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "multer": "^2.0.2",
+    "openai": "^4.0.0",
+    "sqlite3": "^5.1.7"
+  }
+}
